@@ -1,16 +1,18 @@
-## Hi there 👋
+# hellofmirrors
+<div align="center">
+  
+**n***ana ‪‪**ᢉ𐭩**‬‬ 1***8**
+  
+  ‎‎
+    <img width="300" src="https://i.pinimg.com/736x/34/f1/ec/34f1ecaecdb075f3653bbb93cc5a2185.jpg">
+</p>
 
-<!--
-**hellofmirrors/hellofmirrors** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+[**s**traw](https://mitsubunnies.straw.page) </p> ‎‎‎‎[**a**ta](https://napne.atabook.org) </p> *c+h* **&** *int* **a**lways
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+<div align="center">
+
+
+
+</div>‎ ‎ ‎‎ ‎ 
